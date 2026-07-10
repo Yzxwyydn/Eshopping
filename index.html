@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maison Aura | 香水电商主页</title>
+    <meta
+      name="description"
+      content="Maison Aura 香水电商主页，展示高端香氛系列、热卖单品与品牌故事。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark">A</div>
+          <div>
+            <p class="brand-name">Maison Aura</p>
+            <p class="brand-tag">精致香氛电商</p>
+          </div>
+        </div>
+
+        <nav class="nav">
+          <a href="#collections">系列</a>
+          <a href="#bestsellers">热卖</a>
+          <a href="#story">故事</a>
+          <a href="#contact">联系</a>
+        </nav>
+
+        <button class="cart-btn" type="button">
+          购物袋
+          <span class="cart-count">2</span>
+        </button>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">2026 夏季新品</p>
+            <h1>把一整座花园，装进你的日常气息里。</h1>
+            <p class="hero-text">
+              以木质、花香与琥珀为灵感，打造适合白天通勤、夜晚约会与节日礼赠的香水精选。
+            </p>
+
+            <div class="hero-actions">
+              <a class="primary-btn" href="#bestsellers">立即选购</a>
+              <a class="secondary-btn" href="#story">了解品牌</a>
+            </div>
+
+            <ul class="hero-metrics" aria-label="品牌数据">
+              <li>
+                <strong>120+</strong>
+                <span>全球精选香材</span>
+              </li>
+              <li>
+                <strong>4.9/5</strong>
+                <span>用户评分</span>
+              </li>
+              <li>
+                <strong>24h</strong>
+                <span>快速发货</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="hero-visual" aria-label="香水产品展示">
+            <div class="halo halo-one"></div>
+            <div class="halo halo-two"></div>
+
+            <article class="product-card featured">
+              <span class="badge">编辑推荐</span>
+              <div class="bottle bottle-large">
+                <div class="cap"></div>
+                <div class="liquid"></div>
+              </div>
+              <div class="product-meta">
+                <div>
+                  <p class="product-name">No. 08 - Velvet Iris</p>
+                  <p class="product-note">鸢尾花 · 雪松 · 白麝香</p>
+                </div>
+                <p class="product-price">¥698</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="stats-row" aria-label="核心卖点">
+          <div>
+            <strong>0% 杂味</strong>
+            <span>层次清晰，留香更持久</span>
+          </div>
+          <div>
+            <strong>礼盒包装</strong>
+            <span>适合送礼场景，开箱更有仪式感</span>
+          </div>
+          <div>
+            <strong>可试香</strong>
+            <span>先体验再下单，降低决策门槛</span>
+          </div>
+        </section>
+
+        <section class="collections" id="collections">
+          <div class="section-heading">
+            <p class="eyebrow">香调系列</p>
+            <h2>从清晨到夜晚，找到你的专属气味。</h2>
+          </div>
+
+          <div class="collection-grid">
+            <article class="collection-card blush">
+              <p class="collection-label">花香调</p>
+              <h3>柔光玫瑰</h3>
+              <p>明亮玫瑰、牡丹与粉胡椒，适合约会与春日通勤。</p>
+            </article>
+            <article class="collection-card amber">
+              <p class="collection-label">木质调</p>
+              <h3>深夜琥珀</h3>
+              <p>烟熏雪松、琥珀与皮革尾调，留给偏爱成熟气质的人。</p>
+            </article>
+            <article class="collection-card citrus">
+              <p class="collection-label">柑橘调</p>
+              <h3>晨雾佛手柑</h3>
+              <p>佛手柑、橙花与海盐气息，清爽但不轻薄。</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="bestsellers" id="bestsellers">
+          <div class="section-heading">
+            <p class="eyebrow">热卖单品</p>
+            <h2>为你精选三款最受欢迎的香水。</h2>
+          </div>
+
+          <div class="product-grid">
+            <article class="product-tile">
+              <div class="mini-bottle mini-blue"></div>
+              <h3>Moon Silk</h3>
+              <p>晚香玉、鸢尾根、白茶</p>
+              <div class="tile-footer">
+                <span>50ml</span>
+                <strong>¥568</strong>
+              </div>
+            </article>
+            <article class="product-tile">
+              <div class="mini-bottle mini-gold"></div>
+              <h3>Amber Muse</h3>
+              <p>香草、琥珀、广藿香</p>
+              <div class="tile-footer">
+                <span>50ml</span>
+                <strong>¥628</strong>
+              </div>
+            </article>
+            <article class="product-tile">
+              <div class="mini-bottle mini-rose"></div>
+              <h3>Garden Verse</h3>
+              <p>玫瑰、梨、雪松</p>
+              <div class="tile-footer">
+                <span>50ml</span>
+                <strong>¥598</strong>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="story" id="story">
+          <div class="story-panel">
+            <p class="eyebrow">品牌故事</p>
+            <h2>我们用香气，记录你每一个值得被记住的瞬间。</h2>
+            <p>
+              Maison Aura 专注于高级香氛体验，灵感来自城市夜色、清晨花园和旅途中的微风。
+              我们相信一瓶好香水，不只是气味，更是一种态度。
+            </p>
+            <a class="primary-btn" href="#contact">获取试香套装</a>
+          </div>
+
+          <div class="story-aside">
+            <div class="quote-card">
+              <p>
+                “留香不是为了被听见，而是为了在离开后仍然被想起。”
+              </p>
+              <span>品牌主张</span>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer" id="contact">
+        <div>
+          <p class="brand-name">Maison Aura</p>
+          <p class="brand-tag">让每一次出现，都有独特的气味签名。</p>
+        </div>
+        <a class="secondary-btn" href="mailto:hello@maisonaura.com">hello@maisonaura.com</a>
+      </footer>
+    </div>
+  </body>
+</html>
